@@ -1,0 +1,1 @@
+import{a as e}from"./index-DESUL9y9.js";var t=e();function n({consignes:e}){return(0,t.jsx)(`ol`,{className:`space-y-1.5 text-sm leading-relaxed`,children:e.map((e,n)=>(0,t.jsxs)(`li`,{children:[e.texte,e.pause?(0,t.jsxs)(`span`,{className:`ml-1 whitespace-nowrap text-xs text-encre-douce`,children:[`[`,e.pause,` s]`]}):null]},n))})}export{n as t};

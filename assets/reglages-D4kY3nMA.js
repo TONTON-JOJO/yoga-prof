@@ -1,0 +1,1 @@
+import{i as e}from"./index-DESUL9y9.js";var t={voix:null,vitesse:.92,sonSouffle:!0,ambiance:null,volumeAmbiance:.5},n=[{valeur:.8,libelle:`Lente`},{valeur:.92,libelle:`Normale`},{valeur:1.05,libelle:`Rapide`}];function r(){return e(`reglages`,t)}export{r as n,n as t};

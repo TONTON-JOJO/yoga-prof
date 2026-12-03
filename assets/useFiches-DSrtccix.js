@@ -1,0 +1,1 @@
+import{d as e,x as t,y as n}from"./index-DESUL9y9.js";var r=t(n(),1);function i(){let[t,n]=(0,r.useState)(null);return(0,r.useEffect)(()=>{let t=!0;return e().then(e=>t&&n(e)),()=>{t=!1}},[]),t}function a(e){return new Map((e??[]).map(e=>[e.id,e]))}export{i as n,a as t};
